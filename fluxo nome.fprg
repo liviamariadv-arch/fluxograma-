@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="nome fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 09:12:34 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzI5OzIwMjYtMDItMTk7IjAyOjA5OjEwICI7MjE4OA=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzI5OzIwMjYtMDItMTk7IjAyOjU1OjQ5ICI7MjsyMzEw"/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwOToxMjozNCAiOzI7MzAxMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot;Ol&#225;, qual seu nome?&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Muito prazer &quot; &amp; nome &amp; &quot; seja bem-vindo&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

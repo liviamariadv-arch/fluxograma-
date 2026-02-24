@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxo m&#233;dia"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-24 12:03:29 "/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTIxOyIxMTo1NDozMyAiOzI4OTU="/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTIxOyIwOTowNjowOSAiOzE7MzAxMA=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzI5OzIwMjYtMDItMjQ7IjEyOjAzOjI5ICI7MTsyMjk3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1, nota2, nota3" type="Integer" array="False" size=""/>
+            <declare name="media" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite sua nota&quot;" newline="True"/>
+            <input variable="nota1"/>
+            <input variable="nota2"/>
+            <input variable="nota3"/>
+            <assign variable="media" expression="(nota1+nota2+nota3)/3"/>
+            <output expression="&quot;Sua media &#233;&quot;" newline="True"/>
+            <output expression="media" newline="True"/>
+            <if expression="media &gt;=7">
+                <then>
+                    <output expression="&quot;Voc&#234; foi aprovado&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="media&gt;=5&gt;=6.9">
+                        <then>
+                            <output expression="&quot;Voc&#234; foi reprovado&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Voc&#234; est&#225; de recupera&#231;&#227;o&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

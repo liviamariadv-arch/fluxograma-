@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxo sal&#225;rio"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 08:48:13 "/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwNzo1Mzo1MiAiOzI5MDc="/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwODo0ODoxMyAiOzI7MzAxOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <declare name="sal&#225;rio" type="Real" array="False" size=""/>
+            <declare name="porcentagem" type="Real" array="False" size=""/>
+            <declare name="sal&#225;rioAtual" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Digite seu sal&#225;rio &quot;" newline="True"/>
+            <input variable="sal&#225;rio"/>
+            <assign variable="porcentagem" expression="sal&#225;rio*10"/>
+            <output expression="&quot;Seu novo sal&#225;rio &#233; &quot;" newline="True"/>
+            <output expression="porcentagem" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

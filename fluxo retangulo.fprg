@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxo numero"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 07:30:45 "/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwNzowODoxMiAiOzI5MDM="/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwNzozMDo0NSAiOzE7MzAxMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="base" type="Real" array="False" size=""/>
+            <declare name="altura" type="Real" array="False" size=""/>
+            <declare name="area" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o valor da base&quot;" newline="True"/>
+            <input variable="base"/>
+            <output expression="&quot;Digite o valor da altura&quot;" newline="True"/>
+            <input variable="altura"/>
+            <assign variable="area" expression="base*altura"/>
+            <output expression="&quot;sua &#225;rea &#233; &quot;" newline="True"/>
+            <output expression="area" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxo time"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 08:51:28 "/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwODoyMjoxNyAiOzI5MDU="/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtSkNTR1Y0QTsyMDI2LTAyLTE5OyIwODo1MToyOCAiOzI7MzAxOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="time" type="String" array="False" size=""/>
+            <declare name="vit&#243;rias" type="Integer" array="False" size=""/>
+            <declare name="empates" type="Integer" array="False" size=""/>
+            <declare name="soma" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite seu time&quot;" newline="True"/>
+            <input variable="time"/>
+            <output expression="&quot;Qual o n&#250;mero de vit&#243;rias?&quot;" newline="True"/>
+            <input variable="vit&#243;rias"/>
+            <output expression="&quot;Qual o n&#250;mero de empates?&quot;" newline="True"/>
+            <input variable="empates"/>
+            <assign variable="soma" expression="vit&#243;rias + empates"/>
+            <output expression="&quot;Os pontos de seu time s&#227;o:&quot;" newline="True"/>
+            <output expression="soma" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
